@@ -1,4 +1,4 @@
-# G18Snippet's binaraies install
+# G18Snippet's binaries install
 * Be sure Notepad++ is closed<br/>
 * launch either install_npp_32bits.cmd either install_npp_64bits.cmd
 * Launch Notepad++<br/>
