@@ -4,4 +4,4 @@ plugins directory and all its content, should be copied into Notepad++ plugins d
 global.xml contains code snippets declarations. Use this file to configure
 
 # sources:
-	contains c++ source code and visual studio project.
+Contains c++ source code and visual studio project.
