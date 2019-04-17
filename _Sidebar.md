@@ -1,4 +1,3 @@
-# G18Snippet
 ## How It Works ?
 [Installation](https://github.com/vbillet/G18Snippet/wiki/Installation)<br/>
 [Using G18Snippet](#)<br/>
