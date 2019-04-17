@@ -8,4 +8,4 @@ You need to have [Microsoft VC 2017 Redist](https://support.microsoft.com/fr-fr/
 * Launch <b>install_npp_7.6_and_after.cmd</b> if you use Notepad++ version <b>7.6 and after</b>.
 * Launch Notepad++<br/>
 
-Finally check plugins menu. You now have G18 Snippet submenu.
+Finally check plugins menu. You now have G18 Snippet submenu, like this : ![G18 Snippet Menu](https://raw.githubusercontent.com/vbillet/G18Snippet/master/doc/G18SnippetMenu.png)
