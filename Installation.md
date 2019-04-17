@@ -9,3 +9,5 @@ You need to have [Microsoft VC 2017 Redist](https://support.microsoft.com/fr-fr/
 * Launch Notepad++<br/>
 
 Finally check plugins menu. You now have G18 Snippet submenu, like this : ![G18 Snippet Menu](https://raw.githubusercontent.com/vbillet/G18Snippet/master/doc/G18SnippetMenu.png)
+## Troubleshout:
+If some error occurs during installation, please tell it to use here : [New issue page](https://github.com/vbillet/G18Snippet/issues/new/choose).
