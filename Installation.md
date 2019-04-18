@@ -9,6 +9,7 @@ Before installing, be sure Notepad++ is closed. Launch installation command : <b
 
 ![G18 Snippet installation screenshot](https://raw.githubusercontent.com/vbillet/G18Snippet/master/doc/Screens/G18SnippetInstall.png) 
 <br/>
+
 Finally, Launch Notepad++ and check plugins menu. You now have G18 Snippet submenu, like this : ![G18 Snippet Menu](https://raw.githubusercontent.com/vbillet/G18Snippet/master/doc/Screens/G18SnippetMenu.png)
 ## Troubleshout:
 If some error occurs during installation, please tell it to use here : [New issue page](https://github.com/vbillet/G18Snippet/issues/new/choose).
